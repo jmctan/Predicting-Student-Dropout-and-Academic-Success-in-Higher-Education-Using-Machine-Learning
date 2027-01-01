@@ -1,0 +1,2 @@
+# Predicting-Student-Dropout-and-Academic-Success-in-Higher-Education-Using-Machine-Learning
+Machine learning capstone project predicting student dropout, continued enrollment, and graduation using enrollment-time data. Compares classification models, evaluates predictive performance and fairness, and provides data-driven recommendations for early intervention and student retention in higher education.
